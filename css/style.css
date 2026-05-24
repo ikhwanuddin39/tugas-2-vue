@@ -1,0 +1,54 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f4f6; /* gray-100 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db; /* gray-300 */
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af; /* gray-400 */
+}
+
+/* Dark Mode Scrollbar */
+html.dark ::-webkit-scrollbar-track {
+  background: #1f2937; /* gray-800 */
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #4b5563; /* gray-600 */
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #6b7280; /* gray-500 */
+}
+
+/* Timeline Dot */
+.timeline-dot {
+  position: relative;
+}
+
+.timeline-dot::before {
+  content: '';
+  position: absolute;
+  left: -29px; /* adjust based on padding */
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  background-color: #10b981; /* emerald-500 */
+  border: 4px solid #d1fae5; /* emerald-100 */
+  border-radius: 50%;
+  z-index: 10;
+  transition: all 0.5s ease-in-out;
+}
+
+html.dark .timeline-dot::before {
+  border-color: #064e3b; /* emerald-900 */
+}
